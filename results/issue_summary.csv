@@ -1,0 +1,11 @@
+category,issue,findings
+Mismatch,Amount mismatch,120
+Mismatch,Status mismatch,75
+Duplicate,Duplicate in shop,60
+Missing order,Missing in shop,60
+Missing value,Missing customer,50
+Duplicate,Duplicate in ERP,40
+Missing value,Missing amount,40
+Missing order,Missing in ERP,40
+Mismatch,Customer mismatch,35
+Mismatch,Date mismatch,20

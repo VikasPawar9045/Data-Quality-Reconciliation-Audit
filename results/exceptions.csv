@@ -1,0 +1,541 @@
+order_id,issue,category,field,shop_value,erp_value
+ORD-00018,Amount mismatch,Mismatch,amount,299,378
+ORD-00018,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-00027,Date mismatch,Mismatch,date,2026-11-22,2026-11-21
+ORD-00060,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-00065,Duplicate in shop,Duplicate,rows,2,1
+ORD-00094,Duplicate in ERP,Duplicate,rows,1,2
+ORD-00103,Missing customer,Missing value,customer,(blank),C1571
+ORD-00113,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-00115,Missing in ERP,Missing order,rows,1,0
+ORD-00126,Missing in shop,Missing order,rows,0,1
+ORD-00156,Duplicate in shop,Duplicate,rows,2,1
+ORD-00160,Customer mismatch,Mismatch,customer,C0415,C0416
+ORD-00195,Amount mismatch,Mismatch,amount,14997,15096
+ORD-00195,Duplicate in shop,Duplicate,rows,2,1
+ORD-00209,Amount mismatch,Mismatch,amount,2247,2296
+ORD-00209,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-00251,Amount mismatch,Mismatch,amount,5397,5496
+ORD-00251,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-00265,Amount mismatch,Mismatch,amount,598,647
+ORD-00266,Duplicate in ERP,Duplicate,rows,1,2
+ORD-00266,Missing customer,Missing value,customer,(blank),C2145
+ORD-00276,Duplicate in ERP,Duplicate,rows,1,2
+ORD-00298,Date mismatch,Mismatch,date,2026-07-02,2026-07-01
+ORD-00323,Missing amount,Missing value,amount,4398,(blank)
+ORD-00348,Missing customer,Missing value,customer,(blank),C0355
+ORD-00349,Duplicate in ERP,Duplicate,rows,1,2
+ORD-00349,Missing customer,Missing value,customer,(blank),C2178
+ORD-00354,Customer mismatch,Mismatch,customer,C1795,C1796
+ORD-00366,Amount mismatch,Mismatch,amount,2199,2248
+ORD-00378,Duplicate in shop,Duplicate,rows,2,1
+ORD-00404,Duplicate in shop,Duplicate,rows,2,1
+ORD-00408,Missing in ERP,Missing order,rows,1,0
+ORD-00442,Missing customer,Missing value,customer,(blank),C2774
+ORD-00454,Missing amount,Missing value,amount,299,(blank)
+ORD-00470,Amount mismatch,Mismatch,amount,5198,5277
+ORD-00492,Status mismatch,Mismatch,status,Shipped,Processing
+ORD-00522,Missing customer,Missing value,customer,(blank),C2346
+ORD-00525,Amount mismatch,Mismatch,amount,5397,5446
+ORD-00532,Status mismatch,Mismatch,status,Returned,Processing
+ORD-00542,Customer mismatch,Mismatch,customer,C1509,C1510
+ORD-00566,Missing in shop,Missing order,rows,0,1
+ORD-00575,Date mismatch,Mismatch,date,2026-08-28,2026-08-27
+ORD-00577,Missing amount,Missing value,amount,1399,(blank)
+ORD-00647,Missing in ERP,Missing order,rows,1,0
+ORD-00659,Customer mismatch,Mismatch,customer,C0597,C0598
+ORD-00722,Missing customer,Missing value,customer,(blank),C3049
+ORD-00733,Status mismatch,Mismatch,status,Shipped,Processing
+ORD-00772,Missing in ERP,Missing order,rows,1,0
+ORD-00782,Duplicate in shop,Duplicate,rows,2,1
+ORD-00786,Missing customer,Missing value,customer,(blank),C3043
+ORD-00796,Amount mismatch,Mismatch,amount,9998,10097
+ORD-00824,Missing in ERP,Missing order,rows,1,0
+ORD-00840,Amount mismatch,Mismatch,amount,449,498
+ORD-00883,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-00936,Missing in shop,Missing order,rows,0,1
+ORD-01038,Missing in shop,Missing order,rows,0,1
+ORD-01040,Customer mismatch,Mismatch,customer,C0206,C0207
+ORD-01041,Missing in ERP,Missing order,rows,1,0
+ORD-01071,Duplicate in shop,Duplicate,rows,2,1
+ORD-01075,Missing in shop,Missing order,rows,0,1
+ORD-01085,Missing customer,Missing value,customer,(blank),C2869
+ORD-01105,Customer mismatch,Mismatch,customer,C0964,C0965
+ORD-01153,Missing in shop,Missing order,rows,0,1
+ORD-01179,Duplicate in shop,Duplicate,rows,2,1
+ORD-01210,Duplicate in shop,Duplicate,rows,2,1
+ORD-01212,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-01222,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-01244,Missing in ERP,Missing order,rows,1,0
+ORD-01247,Duplicate in ERP,Duplicate,rows,1,2
+ORD-01263,Missing amount,Missing value,amount,9998,(blank)
+ORD-01296,Duplicate in ERP,Duplicate,rows,1,2
+ORD-01317,Amount mismatch,Mismatch,amount,3199,3248
+ORD-01343,Missing in shop,Missing order,rows,0,1
+ORD-01352,Missing customer,Missing value,customer,(blank),C2454
+ORD-01367,Amount mismatch,Mismatch,amount,2199,2278
+ORD-01397,Customer mismatch,Mismatch,customer,C1946,C1947
+ORD-01419,Duplicate in shop,Duplicate,rows,2,1
+ORD-01439,Missing amount,Missing value,amount,299,(blank)
+ORD-01469,Missing in ERP,Missing order,rows,1,0
+ORD-01473,Missing amount,Missing value,amount,3598,(blank)
+ORD-01499,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-01510,Amount mismatch,Mismatch,amount,3199,3248
+ORD-01515,Missing in ERP,Missing order,rows,1,0
+ORD-01516,Customer mismatch,Mismatch,customer,C1405,C1406
+ORD-01533,Missing customer,Missing value,customer,(blank),C2607
+ORD-01536,Missing amount,Missing value,amount,898,(blank)
+ORD-01540,Missing amount,Missing value,amount,299,(blank)
+ORD-01565,Missing in ERP,Missing order,rows,1,0
+ORD-01567,Missing in ERP,Missing order,rows,1,0
+ORD-01642,Missing in ERP,Missing order,rows,1,0
+ORD-01663,Amount mismatch,Mismatch,amount,2798,2877
+ORD-01673,Duplicate in ERP,Duplicate,rows,1,2
+ORD-01682,Amount mismatch,Mismatch,amount,1399,1448
+ORD-01683,Date mismatch,Mismatch,date,2026-05-04,2026-05-03
+ORD-01730,Missing in shop,Missing order,rows,0,1
+ORD-01777,Missing in shop,Missing order,rows,0,1
+ORD-01788,Amount mismatch,Mismatch,amount,3199,3248
+ORD-01800,Duplicate in ERP,Duplicate,rows,1,2
+ORD-01815,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-01845,Date mismatch,Mismatch,date,2026-09-30,2026-09-29
+ORD-01852,Missing in shop,Missing order,rows,0,1
+ORD-01872,Amount mismatch,Mismatch,amount,9998,10097
+ORD-01892,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-01914,Missing in shop,Missing order,rows,0,1
+ORD-01916,Duplicate in ERP,Duplicate,rows,1,2
+ORD-01920,Customer mismatch,Mismatch,customer,C2131,C2132
+ORD-01948,Missing amount,Missing value,amount,299,(blank)
+ORD-01971,Amount mismatch,Mismatch,amount,2198,2297
+ORD-01971,Duplicate in shop,Duplicate,rows,2,1
+ORD-02009,Missing in shop,Missing order,rows,0,1
+ORD-02010,Amount mismatch,Mismatch,amount,449,528
+ORD-02010,Duplicate in shop,Duplicate,rows,2,1
+ORD-02024,Date mismatch,Mismatch,date,2026-01-25,2026-01-24
+ORD-02120,Duplicate in ERP,Duplicate,rows,1,2
+ORD-02120,Missing customer,Missing value,customer,(blank),C2113
+ORD-02153,Missing in shop,Missing order,rows,0,1
+ORD-02168,Missing in shop,Missing order,rows,0,1
+ORD-02179,Customer mismatch,Mismatch,customer,C1677,C1678
+ORD-02182,Missing in ERP,Missing order,rows,1,0
+ORD-02230,Missing customer,Missing value,customer,(blank),C2486
+ORD-02287,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-02305,Amount mismatch,Mismatch,amount,7499,7548
+ORD-02310,Missing customer,Missing value,customer,(blank),C2969
+ORD-02351,Missing in shop,Missing order,rows,0,1
+ORD-02409,Missing in ERP,Missing order,rows,1,0
+ORD-02418,Duplicate in ERP,Duplicate,rows,1,2
+ORD-02420,Customer mismatch,Mismatch,customer,C0481,C0482
+ORD-02428,Duplicate in ERP,Duplicate,rows,1,2
+ORD-02429,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-02448,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-02471,Amount mismatch,Mismatch,amount,2247,2346
+ORD-02491,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-02501,Missing amount,Missing value,amount,2199,(blank)
+ORD-02510,Missing in ERP,Missing order,rows,1,0
+ORD-02521,Amount mismatch,Mismatch,amount,1099,1198
+ORD-02535,Duplicate in shop,Duplicate,rows,2,1
+ORD-02549,Missing customer,Missing value,customer,(blank),C1041
+ORD-02556,Date mismatch,Mismatch,date,2026-06-28,2026-06-27
+ORD-02594,Missing in shop,Missing order,rows,0,1
+ORD-02610,Duplicate in shop,Duplicate,rows,2,1
+ORD-02620,Missing in shop,Missing order,rows,0,1
+ORD-02631,Duplicate in shop,Duplicate,rows,2,1
+ORD-02677,Duplicate in shop,Duplicate,rows,2,1
+ORD-02727,Missing in shop,Missing order,rows,0,1
+ORD-02750,Amount mismatch,Mismatch,amount,1399,1478
+ORD-02754,Duplicate in ERP,Duplicate,rows,1,2
+ORD-02772,Customer mismatch,Mismatch,customer,C0141,C0142
+ORD-02793,Amount mismatch,Mismatch,amount,7499,7598
+ORD-02859,Missing amount,Missing value,amount,22497,(blank)
+ORD-02876,Duplicate in ERP,Duplicate,rows,1,2
+ORD-02932,Missing customer,Missing value,customer,(blank),C3006
+ORD-02946,Missing amount,Missing value,amount,1799,(blank)
+ORD-02960,Duplicate in shop,Duplicate,rows,2,1
+ORD-02991,Missing customer,Missing value,customer,(blank),C2810
+ORD-03023,Missing in ERP,Missing order,rows,1,0
+ORD-03043,Customer mismatch,Mismatch,customer,C3097,C3098
+ORD-03056,Duplicate in shop,Duplicate,rows,2,1
+ORD-03072,Amount mismatch,Mismatch,amount,4999,5078
+ORD-03091,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03098,Duplicate in shop,Duplicate,rows,2,1
+ORD-03109,Missing amount,Missing value,amount,7499,(blank)
+ORD-03127,Missing amount,Missing value,amount,749,(blank)
+ORD-03149,Amount mismatch,Mismatch,amount,897,946
+ORD-03149,Status mismatch,Mismatch,status,Returned,Processing
+ORD-03158,Amount mismatch,Mismatch,amount,1347,1426
+ORD-03161,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03169,Customer mismatch,Mismatch,customer,C1698,C1699
+ORD-03183,Missing customer,Missing value,customer,(blank),C1100
+ORD-03184,Customer mismatch,Mismatch,customer,C1933,C1934
+ORD-03275,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03280,Date mismatch,Mismatch,date,2026-04-05,2026-04-04
+ORD-03287,Amount mismatch,Mismatch,amount,2199,2248
+ORD-03287,Duplicate in shop,Duplicate,rows,2,1
+ORD-03307,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03325,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03357,Missing in shop,Missing order,rows,0,1
+ORD-03379,Missing amount,Missing value,amount,9998,(blank)
+ORD-03381,Missing in ERP,Missing order,rows,1,0
+ORD-03387,Amount mismatch,Mismatch,amount,6398,6477
+ORD-03396,Missing in ERP,Missing order,rows,1,0
+ORD-03402,Amount mismatch,Mismatch,amount,7797,7846
+ORD-03440,Duplicate in ERP,Duplicate,rows,1,2
+ORD-03460,Amount mismatch,Mismatch,amount,9998,10097
+ORD-03478,Missing in shop,Missing order,rows,0,1
+ORD-03492,Missing in shop,Missing order,rows,0,1
+ORD-03547,Amount mismatch,Mismatch,amount,1399,1448
+ORD-03563,Amount mismatch,Mismatch,amount,5397,5476
+ORD-03593,Amount mismatch,Mismatch,amount,2247,2346
+ORD-03606,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03608,Amount mismatch,Mismatch,amount,14998,15047
+ORD-03627,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03628,Status mismatch,Mismatch,status,Cancelled,Processing
+ORD-03648,Status mismatch,Mismatch,status,Cancelled,Processing
+ORD-03657,Amount mismatch,Mismatch,amount,449,548
+ORD-03659,Missing amount,Missing value,amount,5198,(blank)
+ORD-03697,Amount mismatch,Mismatch,amount,749,848
+ORD-03702,Duplicate in shop,Duplicate,rows,2,1
+ORD-03711,Duplicate in shop,Duplicate,rows,2,1
+ORD-03739,Amount mismatch,Mismatch,amount,2599,2678
+ORD-03787,Duplicate in ERP,Duplicate,rows,1,2
+ORD-03804,Duplicate in shop,Duplicate,rows,2,1
+ORD-03811,Missing in shop,Missing order,rows,0,1
+ORD-03825,Duplicate in ERP,Duplicate,rows,1,2
+ORD-03825,Missing customer,Missing value,customer,(blank),C0917
+ORD-03869,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03874,Amount mismatch,Mismatch,amount,299,398
+ORD-03887,Missing amount,Missing value,amount,1399,(blank)
+ORD-03888,Amount mismatch,Mismatch,amount,1099,1148
+ORD-03888,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-03897,Duplicate in shop,Duplicate,rows,2,1
+ORD-03917,Duplicate in ERP,Duplicate,rows,1,2
+ORD-03918,Amount mismatch,Mismatch,amount,4999,5078
+ORD-03918,Duplicate in shop,Duplicate,rows,2,1
+ORD-03977,Missing amount,Missing value,amount,1099,(blank)
+ORD-03994,Duplicate in ERP,Duplicate,rows,1,2
+ORD-04000,Missing in ERP,Missing order,rows,1,0
+ORD-04023,Duplicate in shop,Duplicate,rows,2,1
+ORD-04043,Missing in shop,Missing order,rows,0,1
+ORD-04096,Missing in ERP,Missing order,rows,1,0
+ORD-04109,Amount mismatch,Mismatch,amount,1799,1898
+ORD-04114,Amount mismatch,Mismatch,amount,1099,1148
+ORD-04175,Amount mismatch,Mismatch,amount,299,398
+ORD-04179,Amount mismatch,Mismatch,amount,1099,1198
+ORD-04195,Missing amount,Missing value,amount,2199,(blank)
+ORD-04233,Amount mismatch,Mismatch,amount,4999,5078
+ORD-04252,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-04258,Missing in shop,Missing order,rows,0,1
+ORD-04272,Missing in ERP,Missing order,rows,1,0
+ORD-04310,Missing in shop,Missing order,rows,0,1
+ORD-04318,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-04357,Amount mismatch,Mismatch,amount,3598,3677
+ORD-04376,Duplicate in shop,Duplicate,rows,2,1
+ORD-04398,Status mismatch,Mismatch,status,Returned,Processing
+ORD-04405,Customer mismatch,Mismatch,customer,C2432,C2433
+ORD-04421,Customer mismatch,Mismatch,customer,C2186,C2187
+ORD-04427,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-04446,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-04454,Amount mismatch,Mismatch,amount,3297,3376
+ORD-04458,Amount mismatch,Mismatch,amount,1099,1148
+ORD-04489,Date mismatch,Mismatch,date,2026-01-18,2026-01-17
+ORD-04505,Duplicate in ERP,Duplicate,rows,1,2
+ORD-04505,Missing customer,Missing value,customer,(blank),C2267
+ORD-04507,Duplicate in shop,Duplicate,rows,2,1
+ORD-04514,Amount mismatch,Mismatch,amount,1498,1577
+ORD-04522,Missing in shop,Missing order,rows,0,1
+ORD-04538,Amount mismatch,Mismatch,amount,5198,5297
+ORD-04541,Missing customer,Missing value,customer,(blank),C1887
+ORD-04546,Amount mismatch,Mismatch,amount,2599,2678
+ORD-04590,Amount mismatch,Mismatch,amount,6398,6447
+ORD-04595,Duplicate in ERP,Duplicate,rows,1,2
+ORD-04600,Amount mismatch,Mismatch,amount,749,828
+ORD-04612,Missing customer,Missing value,customer,(blank),C1287
+ORD-04635,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-04652,Missing in shop,Missing order,rows,0,1
+ORD-04657,Missing in shop,Missing order,rows,0,1
+ORD-04664,Missing amount,Missing value,amount,3199,(blank)
+ORD-04681,Duplicate in shop,Duplicate,rows,2,1
+ORD-04687,Amount mismatch,Mismatch,amount,2199,2278
+ORD-04705,Missing in shop,Missing order,rows,0,1
+ORD-04706,Duplicate in shop,Duplicate,rows,2,1
+ORD-04725,Missing customer,Missing value,customer,(blank),C2728
+ORD-04728,Amount mismatch,Mismatch,amount,2199,2298
+ORD-04753,Missing amount,Missing value,amount,598,(blank)
+ORD-04764,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-04765,Customer mismatch,Mismatch,customer,C2672,C2673
+ORD-04767,Amount mismatch,Mismatch,amount,449,528
+ORD-04827,Customer mismatch,Mismatch,customer,C1984,C1985
+ORD-04832,Duplicate in ERP,Duplicate,rows,1,2
+ORD-04853,Amount mismatch,Mismatch,amount,2199,2298
+ORD-04861,Missing in shop,Missing order,rows,0,1
+ORD-04869,Amount mismatch,Mismatch,amount,299,348
+ORD-04872,Missing customer,Missing value,customer,(blank),C3003
+ORD-04974,Customer mismatch,Mismatch,customer,C0057,C0058
+ORD-04978,Missing in ERP,Missing order,rows,1,0
+ORD-04986,Missing amount,Missing value,amount,5198,(blank)
+ORD-05038,Duplicate in shop,Duplicate,rows,2,1
+ORD-05046,Missing in ERP,Missing order,rows,1,0
+ORD-05052,Missing in shop,Missing order,rows,0,1
+ORD-05084,Duplicate in ERP,Duplicate,rows,1,2
+ORD-05105,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-05114,Amount mismatch,Mismatch,amount,1347,1396
+ORD-05121,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-05134,Amount mismatch,Mismatch,amount,3598,3697
+ORD-05143,Missing in shop,Missing order,rows,0,1
+ORD-05157,Amount mismatch,Mismatch,amount,9597,9676
+ORD-05211,Amount mismatch,Mismatch,amount,3199,3248
+ORD-05239,Amount mismatch,Mismatch,amount,4398,4497
+ORD-05243,Missing customer,Missing value,customer,(blank),C0016
+ORD-05273,Status mismatch,Mismatch,status,Returned,Processing
+ORD-05275,Amount mismatch,Mismatch,amount,7499,7548
+ORD-05279,Amount mismatch,Mismatch,amount,22497,22596
+ORD-05290,Missing amount,Missing value,amount,2247,(blank)
+ORD-05297,Duplicate in ERP,Duplicate,rows,1,2
+ORD-05297,Missing customer,Missing value,customer,(blank),C0257
+ORD-05319,Missing in ERP,Missing order,rows,1,0
+ORD-05342,Missing customer,Missing value,customer,(blank),C1571
+ORD-05363,Missing amount,Missing value,amount,3297,(blank)
+ORD-05373,Amount mismatch,Mismatch,amount,299,348
+ORD-05375,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-05402,Amount mismatch,Mismatch,amount,3598,3697
+ORD-05420,Missing in shop,Missing order,rows,0,1
+ORD-05436,Duplicate in shop,Duplicate,rows,2,1
+ORD-05479,Amount mismatch,Mismatch,amount,1399,1478
+ORD-05523,Missing in shop,Missing order,rows,0,1
+ORD-05536,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-05537,Missing in ERP,Missing order,rows,1,0
+ORD-05542,Duplicate in shop,Duplicate,rows,2,1
+ORD-05548,Customer mismatch,Mismatch,customer,C3097,C3098
+ORD-05551,Missing in shop,Missing order,rows,0,1
+ORD-05556,Missing customer,Missing value,customer,(blank),C3088
+ORD-05574,Customer mismatch,Mismatch,customer,C1220,C1221
+ORD-05584,Missing in shop,Missing order,rows,0,1
+ORD-05599,Missing customer,Missing value,customer,(blank),C2401
+ORD-05617,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-05622,Amount mismatch,Mismatch,amount,299,398
+ORD-05645,Missing amount,Missing value,amount,22497,(blank)
+ORD-05650,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-05657,Amount mismatch,Mismatch,amount,299,398
+ORD-05664,Missing amount,Missing value,amount,2599,(blank)
+ORD-05684,Duplicate in shop,Duplicate,rows,2,1
+ORD-05702,Date mismatch,Mismatch,date,2026-05-09,2026-05-08
+ORD-05715,Missing customer,Missing value,customer,(blank),C0821
+ORD-05720,Duplicate in ERP,Duplicate,rows,1,2
+ORD-05745,Customer mismatch,Mismatch,customer,C1858,C1859
+ORD-05773,Amount mismatch,Mismatch,amount,749,828
+ORD-05773,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-05784,Amount mismatch,Mismatch,amount,3598,3697
+ORD-05813,Status mismatch,Mismatch,status,Cancelled,Processing
+ORD-05829,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-05879,Duplicate in shop,Duplicate,rows,2,1
+ORD-05901,Missing in ERP,Missing order,rows,1,0
+ORD-05933,Duplicate in shop,Duplicate,rows,2,1
+ORD-05934,Missing customer,Missing value,customer,(blank),C1331
+ORD-05972,Missing amount,Missing value,amount,3297,(blank)
+ORD-05975,Status mismatch,Mismatch,status,Returned,Processing
+ORD-05978,Missing amount,Missing value,amount,5397,(blank)
+ORD-05989,Status mismatch,Mismatch,status,Shipped,Processing
+ORD-06050,Duplicate in ERP,Duplicate,rows,1,2
+ORD-06050,Missing customer,Missing value,customer,(blank),C1847
+ORD-06066,Missing customer,Missing value,customer,(blank),C2580
+ORD-06072,Amount mismatch,Mismatch,amount,2199,2298
+ORD-06090,Amount mismatch,Mismatch,amount,4999,5078
+ORD-06130,Amount mismatch,Mismatch,amount,3199,3298
+ORD-06147,Amount mismatch,Mismatch,amount,4999,5098
+ORD-06147,Duplicate in shop,Duplicate,rows,2,1
+ORD-06183,Missing customer,Missing value,customer,(blank),C1666
+ORD-06192,Missing customer,Missing value,customer,(blank),C1708
+ORD-06213,Customer mismatch,Mismatch,customer,C3364,C3365
+ORD-06229,Status mismatch,Mismatch,status,Shipped,Processing
+ORD-06271,Missing in ERP,Missing order,rows,1,0
+ORD-06317,Amount mismatch,Mismatch,amount,1799,1878
+ORD-06317,Duplicate in shop,Duplicate,rows,2,1
+ORD-06328,Duplicate in ERP,Duplicate,rows,1,2
+ORD-06328,Missing customer,Missing value,customer,(blank),C0090
+ORD-06329,Duplicate in shop,Duplicate,rows,2,1
+ORD-06339,Missing amount,Missing value,amount,22497,(blank)
+ORD-06340,Missing customer,Missing value,customer,(blank),C2698
+ORD-06371,Duplicate in ERP,Duplicate,rows,1,2
+ORD-06431,Duplicate in shop,Duplicate,rows,2,1
+ORD-06472,Amount mismatch,Mismatch,amount,598,677
+ORD-06490,Duplicate in ERP,Duplicate,rows,1,2
+ORD-06498,Missing amount,Missing value,amount,1498,(blank)
+ORD-06525,Duplicate in ERP,Duplicate,rows,1,2
+ORD-06529,Missing in shop,Missing order,rows,0,1
+ORD-06539,Missing in ERP,Missing order,rows,1,0
+ORD-06565,Date mismatch,Mismatch,date,2026-10-19,2026-10-18
+ORD-06587,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-06608,Amount mismatch,Mismatch,amount,299,348
+ORD-06616,Missing in shop,Missing order,rows,0,1
+ORD-06628,Duplicate in ERP,Duplicate,rows,1,2
+ORD-06679,Amount mismatch,Mismatch,amount,4999,5078
+ORD-06688,Missing in shop,Missing order,rows,0,1
+ORD-06701,Amount mismatch,Mismatch,amount,449,498
+ORD-06737,Duplicate in shop,Duplicate,rows,2,1
+ORD-06752,Date mismatch,Mismatch,date,2026-10-20,2026-10-19
+ORD-06754,Duplicate in shop,Duplicate,rows,2,1
+ORD-06761,Duplicate in shop,Duplicate,rows,2,1
+ORD-06763,Duplicate in shop,Duplicate,rows,2,1
+ORD-06786,Customer mismatch,Mismatch,customer,C0863,C0864
+ORD-06799,Missing in shop,Missing order,rows,0,1
+ORD-06862,Amount mismatch,Mismatch,amount,2798,2877
+ORD-06864,Missing in shop,Missing order,rows,0,1
+ORD-06912,Amount mismatch,Mismatch,amount,897,976
+ORD-06920,Date mismatch,Mismatch,date,2026-11-29,2026-11-28
+ORD-06937,Status mismatch,Mismatch,status,Shipped,Processing
+ORD-06987,Missing in shop,Missing order,rows,0,1
+ORD-07043,Date mismatch,Mismatch,date,2026-10-23,2026-10-22
+ORD-07047,Missing in shop,Missing order,rows,0,1
+ORD-07058,Amount mismatch,Mismatch,amount,4197,4296
+ORD-07058,Duplicate in shop,Duplicate,rows,2,1
+ORD-07072,Customer mismatch,Mismatch,customer,C2215,C2216
+ORD-07114,Missing in ERP,Missing order,rows,1,0
+ORD-07122,Duplicate in ERP,Duplicate,rows,1,2
+ORD-07131,Amount mismatch,Mismatch,amount,2247,2296
+ORD-07138,Amount mismatch,Mismatch,amount,2599,2648
+ORD-07181,Missing in shop,Missing order,rows,0,1
+ORD-07184,Missing in shop,Missing order,rows,0,1
+ORD-07195,Duplicate in ERP,Duplicate,rows,1,2
+ORD-07195,Missing customer,Missing value,customer,(blank),C0114
+ORD-07227,Missing amount,Missing value,amount,4999,(blank)
+ORD-07233,Missing in ERP,Missing order,rows,1,0
+ORD-07236,Missing customer,Missing value,customer,(blank),C1182
+ORD-07238,Amount mismatch,Mismatch,amount,7797,7896
+ORD-07297,Missing amount,Missing value,amount,9597,(blank)
+ORD-07298,Date mismatch,Mismatch,date,2026-10-01,2026-09-30
+ORD-07316,Amount mismatch,Mismatch,amount,7499,7578
+ORD-07346,Missing in shop,Missing order,rows,0,1
+ORD-07358,Missing in shop,Missing order,rows,0,1
+ORD-07376,Amount mismatch,Mismatch,amount,4999,5078
+ORD-07376,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-07407,Amount mismatch,Mismatch,amount,2798,2877
+ORD-07408,Missing customer,Missing value,customer,(blank),C1440
+ORD-07410,Missing in shop,Missing order,rows,0,1
+ORD-07417,Missing in shop,Missing order,rows,0,1
+ORD-07429,Duplicate in shop,Duplicate,rows,2,1
+ORD-07474,Customer mismatch,Mismatch,customer,C2017,C2018
+ORD-07523,Customer mismatch,Mismatch,customer,C3015,C3016
+ORD-07534,Missing customer,Missing value,customer,(blank),C2805
+ORD-07539,Duplicate in shop,Duplicate,rows,2,1
+ORD-07588,Duplicate in ERP,Duplicate,rows,1,2
+ORD-07595,Amount mismatch,Mismatch,amount,1799,1848
+ORD-07644,Customer mismatch,Mismatch,customer,C1954,C1955
+ORD-07652,Missing amount,Missing value,amount,299,(blank)
+ORD-07672,Date mismatch,Mismatch,date,2026-03-16,2026-03-15
+ORD-07684,Amount mismatch,Mismatch,amount,2199,2248
+ORD-07685,Amount mismatch,Mismatch,amount,1399,1498
+ORD-07694,Duplicate in shop,Duplicate,rows,2,1
+ORD-07709,Status mismatch,Mismatch,status,Cancelled,Processing
+ORD-07726,Duplicate in shop,Duplicate,rows,2,1
+ORD-07777,Amount mismatch,Mismatch,amount,5397,5476
+ORD-07790,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-07791,Missing amount,Missing value,amount,6398,(blank)
+ORD-07841,Amount mismatch,Mismatch,amount,4999,5048
+ORD-07841,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-07898,Missing in ERP,Missing order,rows,1,0
+ORD-07919,Missing in ERP,Missing order,rows,1,0
+ORD-07980,Missing in shop,Missing order,rows,0,1
+ORD-07991,Amount mismatch,Mismatch,amount,2599,2648
+ORD-08005,Missing amount,Missing value,amount,2199,(blank)
+ORD-08010,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-08026,Amount mismatch,Mismatch,amount,1399,1448
+ORD-08041,Missing in ERP,Missing order,rows,1,0
+ORD-08052,Amount mismatch,Mismatch,amount,2599,2698
+ORD-08069,Amount mismatch,Mismatch,amount,9597,9696
+ORD-08073,Amount mismatch,Mismatch,amount,1399,1498
+ORD-08083,Amount mismatch,Mismatch,amount,14998,15097
+ORD-08124,Amount mismatch,Mismatch,amount,2599,2698
+ORD-08138,Missing amount,Missing value,amount,1099,(blank)
+ORD-08152,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-08213,Missing amount,Missing value,amount,9998,(blank)
+ORD-08279,Amount mismatch,Mismatch,amount,3199,3298
+ORD-08279,Duplicate in shop,Duplicate,rows,2,1
+ORD-08305,Duplicate in shop,Duplicate,rows,2,1
+ORD-08343,Missing in ERP,Missing order,rows,1,0
+ORD-08378,Customer mismatch,Mismatch,customer,C2842,C2843
+ORD-08384,Duplicate in ERP,Duplicate,rows,1,2
+ORD-08397,Date mismatch,Mismatch,date,2026-11-21,2026-11-20
+ORD-08402,Missing customer,Missing value,customer,(blank),C2476
+ORD-08452,Missing customer,Missing value,customer,(blank),C0106
+ORD-08458,Status mismatch,Mismatch,status,Returned,Processing
+ORD-08493,Customer mismatch,Mismatch,customer,C2017,C2018
+ORD-08547,Missing in shop,Missing order,rows,0,1
+ORD-08565,Amount mismatch,Mismatch,amount,299,378
+ORD-08565,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-08571,Duplicate in shop,Duplicate,rows,2,1
+ORD-08585,Duplicate in ERP,Duplicate,rows,1,2
+ORD-08595,Amount mismatch,Mismatch,amount,2199,2248
+ORD-08609,Amount mismatch,Mismatch,amount,299,348
+ORD-08623,Amount mismatch,Mismatch,amount,3199,3248
+ORD-08623,Duplicate in shop,Duplicate,rows,2,1
+ORD-08624,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-08641,Missing customer,Missing value,customer,(blank),C1434
+ORD-08675,Missing in ERP,Missing order,rows,1,0
+ORD-08685,Duplicate in ERP,Duplicate,rows,1,2
+ORD-08692,Duplicate in shop,Duplicate,rows,2,1
+ORD-08697,Duplicate in ERP,Duplicate,rows,1,2
+ORD-08717,Status mismatch,Mismatch,status,Shipped,Processing
+ORD-08772,Missing in shop,Missing order,rows,0,1
+ORD-08784,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-08809,Amount mismatch,Mismatch,amount,3199,3248
+ORD-08812,Duplicate in shop,Duplicate,rows,2,1
+ORD-08836,Missing in shop,Missing order,rows,0,1
+ORD-08858,Missing in shop,Missing order,rows,0,1
+ORD-08865,Duplicate in shop,Duplicate,rows,2,1
+ORD-08884,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-08892,Duplicate in ERP,Duplicate,rows,1,2
+ORD-08892,Missing customer,Missing value,customer,(blank),C3170
+ORD-08934,Missing in ERP,Missing order,rows,1,0
+ORD-08937,Date mismatch,Mismatch,date,2026-11-26,2026-11-25
+ORD-08939,Amount mismatch,Mismatch,amount,6398,6497
+ORD-08942,Missing in shop,Missing order,rows,0,1
+ORD-08960,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-08967,Date mismatch,Mismatch,date,2026-05-06,2026-05-05
+ORD-08968,Duplicate in shop,Duplicate,rows,2,1
+ORD-09028,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09053,Missing in shop,Missing order,rows,0,1
+ORD-09117,Amount mismatch,Mismatch,amount,5198,5247
+ORD-09150,Missing in shop,Missing order,rows,0,1
+ORD-09159,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09177,Amount mismatch,Mismatch,amount,7499,7598
+ORD-09186,Amount mismatch,Mismatch,amount,1799,1848
+ORD-09195,Duplicate in shop,Duplicate,rows,2,1
+ORD-09283,Missing customer,Missing value,customer,(blank),C0299
+ORD-09297,Missing in shop,Missing order,rows,0,1
+ORD-09306,Missing amount,Missing value,amount,299,(blank)
+ORD-09343,Duplicate in ERP,Duplicate,rows,1,2
+ORD-09388,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09410,Missing customer,Missing value,customer,(blank),C0813
+ORD-09419,Missing amount,Missing value,amount,7499,(blank)
+ORD-09429,Amount mismatch,Mismatch,amount,1799,1878
+ORD-09433,Date mismatch,Mismatch,date,2026-01-21,2026-01-20
+ORD-09449,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09464,Customer mismatch,Mismatch,customer,C3187,C3188
+ORD-09510,Missing in ERP,Missing order,rows,1,0
+ORD-09514,Missing customer,Missing value,customer,(blank),C0669
+ORD-09526,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09575,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09577,Amount mismatch,Mismatch,amount,6597,6646
+ORD-09588,Missing customer,Missing value,customer,(blank),C3260
+ORD-09621,Missing customer,Missing value,customer,(blank),C1274
+ORD-09646,Missing in shop,Missing order,rows,0,1
+ORD-09675,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09687,Missing in ERP,Missing order,rows,1,0
+ORD-09696,Amount mismatch,Mismatch,amount,749,828
+ORD-09710,Amount mismatch,Mismatch,amount,14998,15077
+ORD-09723,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09726,Duplicate in shop,Duplicate,rows,2,1
+ORD-09743,Duplicate in shop,Duplicate,rows,2,1
+ORD-09747,Amount mismatch,Mismatch,amount,2798,2877
+ORD-09747,Status mismatch,Mismatch,status,Shipped,Processing
+ORD-09767,Missing in ERP,Missing order,rows,1,0
+ORD-09815,Customer mismatch,Mismatch,customer,C0526,C0527
+ORD-09880,Amount mismatch,Mismatch,amount,7499,7598
+ORD-09900,Status mismatch,Mismatch,status,Delivered,Shipped
+ORD-09901,Amount mismatch,Mismatch,amount,6398,6477
+ORD-09920,Missing amount,Missing value,amount,1099,(blank)
+ORD-09923,Customer mismatch,Mismatch,customer,C1391,C1392
+ORD-09932,Missing in ERP,Missing order,rows,1,0
+ORD-09945,Missing in shop,Missing order,rows,0,1
+ORD-09956,Customer mismatch,Mismatch,customer,C1241,C1242
