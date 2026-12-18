@@ -26,7 +26,7 @@ The two sources shared 9,900 IDs. Across the 10,000 distinct IDs in either sourc
 | Order absent from one source | 100 | Export filters and rejected imports |
 | Required value missing | 90 | Customer ID mapping and currency conversion |
 
-The most common single finding was an **amount mismatch**. For 9,860 orders with both amounts present, 120 amounts differed. The ERP total was ₹9,100 higher. The sample includes delivery fees on one side. I would verify how each system defines the order total before proposing a correction.
+The most common single finding was an **amount mismatch**. Of the 9,860 orders with both amounts present, 120 differed (1.22%). The ERP total was ₹9,100 higher. The sample includes delivery fees on one side. I would verify how each system defines the order total before proposing a correction.
 
 ### Trace one case
 
@@ -40,7 +40,7 @@ On 28 February, order **ORD-00018** was ₹299 and *Delivered* in the shop, but 
 
 1. [01_load_mysql.sql](sql/01_load_mysql.sql) creates a new database called `vp_order_audit_2026` and loads both tables. Run this once. If the name is in use, choose a new name in both opening statements before running.
 2. Select that database as the default schema. [02_reconcile.sql](sql/02_reconcile.sql) rebuilds the two audit views in the selected database.
-3. [03_review.sql](sql/03_review.sql) returns the counts, differences and source evidence. Query 3 should match the issue PivotTable.
+3. [03_review.sql](sql/03_review.sql) returns the counts, differences and source evidence. Query 3 should match the issue PivotTable. Query 6 shows the amount mismatch rate among orders with both amounts present. Query 9 splits the workload into orders with zero, one or two findings.
 
 **Python** · From the project folder in Windows PowerShell, use Python 3.11 or 3.12.
 
